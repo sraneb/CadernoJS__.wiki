@@ -13,7 +13,7 @@ Primeiramente iremos criar um arquivo em HTML, aonde colocaremos `HTML:5` ele va
 ### `</html>`
 ###  quando vc usa "/" ele vai fechar uma parte do seu código 
 # - Agora vamos colocar a tag `button` em seu código essa tag vai criar um botão em seu html vamos usar esse botão para exibir as horas! 
-### `<body>`
+ `<body>`
 ### `<button type="button" onclick="document.getElementById('demo').innerHTML = Date()">`
 ###  `!</button>`
 ### `<p id="demo">`
